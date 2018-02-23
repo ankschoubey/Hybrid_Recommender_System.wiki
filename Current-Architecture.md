@@ -12,7 +12,7 @@ To get top down view of architecture recommended order for read is:
 (9) Core.py
 
 
-https://i.imgur.com/qGOVaXg.png
+![](https://i.imgur.com/qGOVaXg.png)
 
 # core.py
 =======
