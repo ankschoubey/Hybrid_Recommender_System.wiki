@@ -15,33 +15,6 @@ To get top down view of architecture recommended order for read is:
 
 ![](https://i.imgur.com/qGOVaXg.png)
 
-# core.py
-=======
-
-includes all helper function that will be used in other modules
-
-- **reverse_argsort**
-
-Returns the indices that would sort an array
-
-in descending order
-
-- **pairwise_cosine**
-
-generates similarity matrix
-
-// Replacement in progress. That combines pairwise_cosine and reverse_argsort with limited data stored in memory at a time. will be useful for loading larger dataset
-
-- **load_pickle**
-
-- **save_pickle**
-
-- **union**
-
-pass any number of lists are argument and it will return
-
-union of them
-
 # generate_defaults.py
 ====================
 
@@ -75,6 +48,42 @@ Loads a **extracted movielens dataset into mysql**
 - **MovieLens**
 
 **Useless** class. was used to when database was not implemented. Will be soon deleted after removing all references.
+
+# json_formater.py
+
+After performing all recommender_algorithm the data is passed to this.
+
+deals with getting movie info from database and if info is not available, download the data from API along with image and repeat and generating a JSON output.
+
+Input for recommender is in this form of dictionary:
+
+{
+
+"Popular": [ids of popular movies],
+
+"Because you like this you also like this": [ids of movies]
+
+}
+
+Output is a json with same for and extra key named 
+
+"movies": [] //need a little change
+
+
+# themoviedb.py
+=============
+
+Get information from TheMovieDB API and save return it
+
+# hybridization.py
+
+====================
+
+Includes functions to perform different types of Hybridization.
+
+Currently only mixed hybridization is implemented
+
+**Pass multiple lists** to perform the operation
 
 # content_based_filtering.py
 
@@ -111,41 +120,7 @@ Fetched Item and User based data from database.
 
 One function named **generate_prediction** can be used to get newly computer prediction //to be removed
 
-# hybridization.py
 
-====================
-
-Includes functions to perform different types of Hybridization.
-
-Currently only mixed hybridization is implemented
-
-**Pass multiple lists** to perform the operation
-
-# json_formater.py
-============================================================================================================================
-
-After performing all recommender_algorithm the data is passed to this.
-
-deals with getting movie info from database and if info is not available, download the data from API along with image and repeat and generating a JSON output.
-
-Input for recommender is in this form of dictionary:
-
-{
-
-"Popular": [ids of popular movies],
-
-"Because you like this you also like this": [ids of movies]
-
-}
-
-Output is a json with same for and extra key named 
-
-"movies": [] //need a little change
-
-# themoviedb.py
-=============
-
-Get information from TheMovieDB API and save return it
 
 # recommender.py
 ==============
@@ -155,3 +130,32 @@ Currently** links all other modules** together
 If **for demo** and** testing purposes only**.
 
 While making actual recommendation through website we will be needing separate classes to provide connections.
+
+
+# core.py
+=======
+
+includes all helper function that will be used in other modules
+
+- **reverse_argsort**
+
+Returns the indices that would sort an array
+
+in descending order
+
+- **pairwise_cosine**
+
+generates similarity matrix
+
+// Replacement in progress. That combines pairwise_cosine and reverse_argsort with limited data stored in memory at a time. will be useful for loading larger dataset
+
+- **load_pickle**
+
+- **save_pickle**
+
+- **union**
+
+pass any number of lists are argument and it will return
+
+union of them
+
