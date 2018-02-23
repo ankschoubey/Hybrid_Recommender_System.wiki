@@ -1,15 +1,16 @@
 ## Read text bellow the image if image is not clear
 
 To get top down view of architecture recommended order for read is:
-(1) Generate Defaults 
-(2) Dataset.py 
-(3) JSON formatter
-(4) themoviedb.py 
-(5) Hybridization 
-(6) Content Based 
-(7) Collaborative 
-(8) Recommender.py 
-(9) Core.py
+
+1. Generate Defaults 
+1. Dataset.py 
+1. JSON formatter
+1. themoviedb.py 
+1. Hybridization 
+1. Content Based 
+1. Collaborative 
+1. Recommender.py 
+1. Core.py
 
 
 ![](https://i.imgur.com/qGOVaXg.png)
