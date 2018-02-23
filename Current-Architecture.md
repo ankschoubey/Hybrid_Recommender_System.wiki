@@ -28,15 +28,9 @@ in descending order
 
 - **pairwise_cosine**
 
-# generates similarity matrix
+generates similarity matrix
 
-// Replacement in progress. That combines
-
-pairwise_cosine and reverse_argsort with
-
-limited data stored in memory at a time.
-
-will be useful for loading larger dataset
+// Replacement in progress. That combines pairwise_cosine and reverse_argsort with limited data stored in memory at a time. will be useful for loading larger dataset
 
 - **load_pickle**
 
