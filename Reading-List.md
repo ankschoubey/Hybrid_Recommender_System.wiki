@@ -5,7 +5,7 @@
 
 [A PRACTICAL GUIDE TO BUILDING RECOMMENDER SYSTEMS](https://buildingrecommenders.wordpress.com/)
 
-****
+## For Faster Numerical Computations in Python
 
 [NumPy Tutorial: Data analysis with Python](https://www.dataquest.io/blog/numpy-tutorial-python/)
 
