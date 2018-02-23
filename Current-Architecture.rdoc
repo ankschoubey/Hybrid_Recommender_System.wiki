@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/qGOVaXg.png)
 
-core.py
+# core.py
 =======
 
 includes all helper function that will be used in other modules
@@ -13,7 +13,7 @@ in descending order
 
 - **pairwise_cosine**
 
-generates similarity matrix
+# generates similarity matrix
 
 // Replacement in progress. That combines
 
@@ -33,7 +33,7 @@ pass any number of lists are argument and it will return
 
 union of them
 
-generate_defaults.py
+# generate_defaults.py
 ====================
 
 **Used by almost all classes. **
@@ -48,7 +48,7 @@ generate_defaults.py
 
 The output is saved in defaults.pickle
 
-dataset.py
+# dataset.py
 ==========
 
 3 classes
@@ -67,7 +67,7 @@ Loads a **extracted movielens dataset into mysql**
 
 **Useless** class. was used to when database was not implemented. Will be soon deleted after removing all references.
 
-content_based_filtering.py
+# content_based_filtering.py
 
 ==============================
 
@@ -83,7 +83,7 @@ _____ Needs little code modification so that generation/saving to database and
 
 getting precomputed values from database are seperate classes. #CleanCode
 
-collaborative_filtering.py
+# collaborative_filtering.py
 ==========================
 
 One import variable: cf_table which stores names of database tables to be used
@@ -102,7 +102,7 @@ Fetched Item and User based data from database.
 
 One function named **generate_prediction** can be used to get newly computer prediction //to be removed
 
-hybridization.py
+# hybridization.py
 
 ====================
 
@@ -112,7 +112,7 @@ Currently only mixed hybridization is implemented
 
 **Pass multiple lists** to perform the operation
 
-[json_formater.py](https://github.com/ankschoubey/Hybrid-Recommender-System/blob/master/json_formater.py "json_formater.py")
+# json_formater.py
 ============================================================================================================================
 
 After performing all recommender_algorithm the data is passed to this.
@@ -133,12 +133,12 @@ Output is a json with same for and extra key named 
 
 "movies": [] //need a little change
 
-themoviedb.py
+# themoviedb.py
 =============
 
 Get information from TheMovieDB API and save return it
 
-recommender.py
+# recommender.py
 ==============
 
 Currently** links all other modules** together
